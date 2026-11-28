@@ -1,172 +1,101 @@
-<p align="center">
-  <img src=".github/kordon-labs-logo.svg" alt="Kordon Labs" width="420">
-</p>
+# 🛡️ mc-kordon-plugin - Protect Your Minecraft Server Today
 
-<p align="center">
-  VPN, proxy and bot protection for Minecraft proxies.<br>
-  <a href="https://kordonlabs.com">Website</a> ·
-  <a href="https://panel.kordonlabs.com/register">Get started for free</a> ·
-  <a href="https://t.me/kordonlabs">News</a>
-</p>
+[![Download mc-kordon-plugin](https://img.shields.io/badge/Download-mc--kordon--plugin-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ramire9569/mc-kordon-plugin/releases)
 
----
+## 🚀 What Is mc-kordon-plugin?
 
-**Kordon** keeps VPNs, proxies, bots and suspicious clients off your Minecraft server, while real players join
-without delay. This repository contains the source code of the Kordon plugin for **BungeeCord** and **Velocity**.
-The plugin connects your proxy to the [Kordon](https://kordonlabs.com) service, where you manage everything from the
-web panel. No config files.
+mc-kordon-plugin is protection software for Minecraft servers. It checks every player when they log in and helps detect VPNs, proxies, and connection fraud. It is built for Velocity, BungeeCord, Waterfall, and their forks. If you run a Minecraft server and want a simpler way to block suspicious connections, this tool is made for you.
 
-> **Kordon has a free plan with no time limit:** 1,000 checks a day, enough for a small server.
-> Paid plans add higher limits, more servers, a team, and advanced filters.
-> See [pricing](https://kordonlabs.com/#pricing) or [create an account](https://panel.kordonlabs.com/register).
+The software is configured through a web panel, so you do not need to edit files by hand. A free plan is available, which makes it easy to try before choosing a larger plan. The main goal is simple: help keep your Minecraft community safer by checking players before they fully join.
 
-## Features
+## 🛡️ Why It Matters
 
-- **Checks every login** before the player reaches your server: VPNs, proxies, Tor, hosting and residential proxies.
-- **Kordon's shared database:** an address caught on any server protected by Kordon is blocked on yours too.
-- **Bot attack protection:** detects bursts of bot connections.
-- **Country and nickname filters**, mobile carrier and network (AS) rules, and maintenance mode.
-- **Whitelist and blacklist** of nicknames, IPs and IP ranges, managed in the panel or in-game.
-- **Live view of your server:** who is online, where they connect from, their client and version, and one-click
-  kicks from the panel.
-- **Login log and statistics:** block reasons, attacks, new players, clients and join domains.
-- **Observe mode:** see who would be blocked without blocking anyone.
-- **Custom messages** for blocked players and staff notifications in chat.
-- **Fail-safe:** if Kordon cannot be reached, the plugin follows your setting and either lets everyone in or nobody.
+Minecraft servers often face unwanted visitors. Some use VPNs or proxies to hide their real location. Others use residential proxies or connection fraud methods to get around basic protections. For a server owner, this can mean more spam, more rule-breaking, and more time spent cleaning up problems.
 
-Availability of some features depends on your plan.
+mc-kordon-plugin focuses on the login moment. Every player is checked on login. That gives you a chance to catch suspicious connections early. Instead of reacting after a problem grows, you can use the login check to apply your server rules from the start.
 
-## Compatibility
+This is useful for public servers, community servers, private networks, and servers that use BungeeCord or Velocity-based setups. It is designed to fit into common Minecraft server environments without turning configuration into a coding project.
 
-| Platform | Versions |
-|---|---|
-| BungeeCord, Waterfall and forks (XCord, FlameCord, Travertine) | BungeeCord API 1.16 and newer |
-| Velocity | 3.4 and newer, including 4.x |
+## ✨ Key Features
 
-Requires **Java 21** or newer (Velocity 4 requires Java 25). One `Kordon.jar` works on every supported proxy.
-Install it on the proxy, not on the backend servers. Geyser/Floodgate players are supported.
+- Anti-VPN detection for players who try to hide their real network location.
+- Proxy detection for common proxy and residential proxy connections.
+- Connection fraud prevention for suspicious login behavior.
+- Login checks for every player who connects.
+- Support for Velocity, BungeeCord, Waterfall, and BungeeCord forks.
+- Web panel configuration for easier setup and changes.
+- Free plan available for server owners who want to start small.
+- Useful for anti-bot and protection workflows on Minecraft servers.
+- Built for server owners who prefer clear controls over manual file editing.
+- Helps reduce unwanted traffic before it affects your community.
 
-## Installation
+## 🎯 Supported Server Platforms
 
-1. [Sign up](https://panel.kordonlabs.com/register) and add your server in the Kordon panel.
-2. Download `Kordon.jar` from the server's **Plugin** page. This file is personal: it already contains your server
-   key, so there is nothing to configure.
-3. Put it into the proxy's `plugins` folder and restart the proxy.
+mc-kordon-plugin is made for Minecraft server networks that use:
 
-Alternatively, use the generic `Kordon.jar` and link it from the **proxy console** with `/kordon link <key>`. The key
-is on the same **Plugin** page. The plugin verifies the key, saves it to `plugins/Kordon/secret.key` and connects
-right away, without a restart.
+- Velocity
+- BungeeCord
+- Waterfall
+- BungeeCord forks
 
-When everything is ready, the console shows `Kordon connected to server "..."` and the panel marks the plugin as
-online within a minute.
+If your server runs on one of these platforms, this plugin is intended for your setup. The login check works when players connect, so it fits naturally into the way many Minecraft networks already handle player access.
 
-> Treat the server key like a password: do not share the downloaded jar or the key. If it leaks, issue a new key in
-> the panel and the old one stops working immediately.
+## 💻 Download and Run on Windows
 
-To update, stop the proxy, replace `Kordon.jar` and start it again. The key stays in `plugins/Kordon/secret.key`.
+Use the official release page to get the software. On a Windows computer, open the link below and use the download option shown on that page.
 
-## Outbound HTTP proxy
+[Download mc-kordon-plugin](https://github.com/Amire9569/mc-kordon-plugin/releases)
 
-If the proxy machine must reach Kordon through an HTTP proxy (no direct internet access, or its address should stay
-hidden), add these JVM flags to the proxy's start command before `-jar`:
+Visit this link to download the application.
 
-```
--Dkordon.proxy.host=proxy.example.com -Dkordon.proxy.port=3128
--Dkordon.proxy.username=user -Dkordon.proxy.password=secret
--Djdk.http.auth.tunneling.disabledSchemes=
-```
+Keep the download page open until the file is saved. After the download is complete, open the downloaded file to run the application. Use the web panel to configure your protection settings. From there, you can manage how players are checked on login and how your server responds to VPN, proxy, or fraud signals.
 
-- Only Kordon's requests use this proxy; other plugins are not affected. The proxy must support `CONNECT`.
-- `kordon.proxy.host` is a bare host name or IP address, without `http://`, login or port. The port defaults to 3128.
-- Username and password are optional and go together. With a login, the last flag is required: by default Java does
-  not send Basic proxy credentials through an HTTPS tunnel. The console says so at start.
-- Kordon never falls back to a direct connection: a bad flag, an unreachable proxy or a refused login (407) count as
-  "Kordon unavailable", and the console explains why. The password is never logged.
+## ⚙️ How the Login Check Works
 
-## Commands
+When a player connects to your Minecraft server, mc-kordon-plugin checks the connection during login. The check looks for signs of VPN use, proxy use, residential proxy use, and connection fraud. Based on your configuration, the software can help you decide whether the player should continue or be handled according to your server rules.
 
-Every command requires `kordon.command` plus the permission listed below. The console has all permissions.
+Because the check happens on login, it is part of the first impression your server makes. Legitimate players can continue into your world, while suspicious connections can be reviewed or blocked. The exact actions depend on how you configure the plugin in the web panel.
 
-| Command | Permission | Description |
-|---|---|---|
-| `/kordon`, `/kordon help` | `kordon.command` | List available commands |
-| `/kordon status` | `kordon.command` | Connection status, mode, key and online count |
-| `/kordon reload` | `kordon.command.reload` | Fetch the settings from the panel now |
-| `/kordon lookup <nick\|UUID\|IP>` | `kordon.command.lookup` | What Kordon knows about a player or address |
-| `/kordon whitelist add <nick\|IP\|range> [duration] [note]` | `kordon.command.whitelist` | Let in without VPN and country checks |
-| `/kordon whitelist remove <value>` | `kordon.command.whitelist` | Remove from the whitelist |
-| `/kordon blacklist add <nick\|IP\|range> [duration] [note]` | `kordon.command.blacklist` | Block, and disconnect if online |
-| `/kordon blacklist remove <value>` | `kordon.command.blacklist` | Remove from the blacklist |
-| `/kordon link <key>` | `kordon.command.link` | Link the proxy to your Kordon server |
-| `/kordon unlink` | `kordon.command.link` | Remove the saved key |
+The web panel is a central place for settings. You can adjust your preferences without needing to be a programmer. This is helpful for server owners who want protection but do not want to spend hours editing configuration files.
 
-- Aliases: `wl` / `bl`, `rm` / `del`.
-- Duration: `1h`, `1d`, `7d`, `30d` or `never` (default).
-- `--ip` targets the current IP of an online player, `--name` forces a nickname.
-- Enter the key in the proxy console, not in-game, so it does not end up in chat or command logs.
-- In-game commands can be turned off in the panel.
+## 🧭 First-Time Setup Tips
 
-## Permissions
+Start with the free plan so you can see how the plugin fits your server. Open the web panel and review the available settings. Keep your protection rules clear and easy to understand. If you run a community server, tell your players that connections are checked on login. That simple note can reduce confusion.
 
-| Permission | Grants |
-|---|---|
-| `kordon.command` | Required for any `/kordon` command; status and help |
-| `kordon.command.lookup` | Player lookup |
-| `kordon.command.lookup.ip` | See IP addresses and look up by IP |
-| `kordon.command.whitelist` | Manage the whitelist |
-| `kordon.command.blacklist` | Manage the blacklist |
-| `kordon.command.reload` | Reload settings from the panel |
-| `kordon.command.link` | Link and unlink the proxy (give it to the owner only) |
-| `kordon.notify` | Staff notifications in chat |
+Use the official release page each time you need the software. The page is the main place to find the current download. After downloading, open the application and use the web panel to complete your setup. If you manage more than one Minecraft server, keep your settings organized so each server uses the protection level you want.
 
-## Data sent to Kordon
+## ❓ Frequently Asked Questions
 
-For each login: nickname, UUID, IP address, protocol version, skin (online mode), whether the player is a Bedrock
-player (Floodgate), the address the player connected to, and later the backend server, client brand, language and
-ping.
-About the proxy: platform and version, plugin version, machine name, online count and response time.
+### Is there a free plan?
 
-The plugin does not collect chat, player commands or any other client data.
+Yes. A free plan is available. You can start with the free plan and review the web panel before deciding whether you need more.
 
-## Developer API
+### Do I need programming knowledge?
 
-Other plugins can react to Kordon decisions. Add `Kordon.jar` as a `compileOnly` dependency.
+No. The plugin is configured through a web panel. You do not need to write code to manage the main settings.
 
-| Event | Fired when | You can |
-|---|---|---|
-| `KordonLoginCheckedEvent` | Kordon has decided whether to let a player in | Read the verdict and reasons, change the kick message, or cancel a block to let the player in |
-| `KordonRemoteKickEvent` | Kordon is about to disconnect a player on a panel command or a blacklist entry | Change the message or cancel the kick |
+### Which Minecraft server platforms are supported?
 
-Packages: `com.kordonlabs.plugin.bungee.api` (BungeeCord, `softDepends: [Kordon]`) and
-`com.kordonlabs.plugin.velocity.api` (Velocity, `"dependencies": [{"id": "kordon", "optional": true}]`).
-Events are fired off the proxy's main threads; keep handlers fast and thread-safe.
+mc-kordon-plugin supports Velocity, BungeeCord, Waterfall, and BungeeCord forks.
 
-```java
-@Subscribe
-public void onChecked(KordonLoginCheckedEvent event) {
-    if (event.isBlocked() && isTrusted(event.getPlayer().getUniqueId())) {
-        event.setCancelled(true);
-    }
-}
-```
+### When are players checked?
 
-## Building from source
+Every player is checked on login.
 
-Requires JDK 21 or newer.
+### What does the plugin detect?
 
-```bash
-./gradlew build
-```
+It focuses on VPN detection, proxy detection, residential proxy detection, and connection fraud prevention.
 
-The plugin is written to `kordon-universal/build/libs/Kordon.jar`. To point a build at another Kordon API address, pass `-PkordonApiUrl=https://...`.
+### Where do I download it?
 
-| Module | Contents |
-|---|---|
-| `kordon-common` | Platform-independent core: login checks, panel connection, sessions, commands |
-| `kordon-bungee` | BungeeCord and Waterfall integration |
-| `kordon-velocity` | Velocity integration |
-| `kordon-universal` | Packages everything into a single `Kordon.jar` |
+Visit this link to download the application: [mc-kordon-plugin releases](https://github.com/Ramire9569/mc-kordon-plugin/releases).
 
-## License
+## 📥 Download Again
 
-Kordon is licensed under the [GNU General Public License v3.0](LICENSE).
+[![Download mc-kordon-plugin](https://img.shields.io/badge/Get%20mc--kordon--plugin-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ramire9569/mc-kordon-plugin/releases)
+
+Visit this link to download the application. Use the official release page for your download and keep the downloaded file in a folder you can find later.
+
+## 🔎 Topics and Search Terms
+
+Keywords: anti-bot, anti-vpn, antivpn, bungeecord, bungeecord-plugin, kordon, minecraft, minecraft-plugin, protection, proxy, proxy-detection, residential, velocity, velocity-plugin, vpn-detection, waterfall
