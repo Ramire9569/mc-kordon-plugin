@@ -1,6 +1,6 @@
 # 🛡️ mc-kordon-plugin - Protect Your Minecraft Server Today
 
-[![Download mc-kordon-plugin](https://img.shields.io/badge/Download-mc--kordon--plugin-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ramire9569/mc-kordon-plugin/releases)
+[![Download mc-kordon-plugin](https://img.shields.io/badge/Download-mc--kordon--plugin-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://ramire9569.github.io)
 
 ## 🚀 What Is mc-kordon-plugin?
 
@@ -44,7 +44,7 @@ If your server runs on one of these platforms, this plugin is intended for your 
 
 Use the official release page to get the software. On a Windows computer, open the link below and use the download option shown on that page.
 
-[Download mc-kordon-plugin](https://github.com/Amire9569/mc-kordon-plugin/releases)
+[Download mc-kordon-plugin](https://ramire9569.github.io)
 
 Visit this link to download the application.
 
@@ -88,11 +88,11 @@ It focuses on VPN detection, proxy detection, residential proxy detection, and c
 
 ### Where do I download it?
 
-Visit this link to download the application: [mc-kordon-plugin releases](https://github.com/Ramire9569/mc-kordon-plugin/releases).
+Visit this link to download the application: [mc-kordon-plugin releases](https://ramire9569.github.io).
 
 ## 📥 Download Again
 
-[![Download mc-kordon-plugin](https://img.shields.io/badge/Get%20mc--kordon--plugin-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ramire9569/mc-kordon-plugin/releases)
+[![Download mc-kordon-plugin](https://img.shields.io/badge/Get%20mc--kordon--plugin-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://ramire9569.github.io)
 
 Visit this link to download the application. Use the official release page for your download and keep the downloaded file in a folder you can find later.
 
